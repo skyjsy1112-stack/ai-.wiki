@@ -1,1 +1,1 @@
-f[text](url)ddd
+****Activity 2: 포켓몬 AI
