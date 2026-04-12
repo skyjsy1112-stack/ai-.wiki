@@ -122,15 +122,23 @@
 
 > **step 1: 코드 생성**
 
+<img width="760" height="1072" alt="스크린샷 2026-04-12 215653" src="https://github.com/user-attachments/assets/0d9ab596-d62f-4d84-bf8f-615d151ba093" />
 
 
 ***
 > **step 2: 코드 리뷰/설명**
 
+<img width="782" height="948" alt="스크린샷 2026-04-12 215746" src="https://github.com/user-attachments/assets/3cd627d4-80c1-4668-885a-5b562e1e4a2d" />
+<img width="696" height="872" alt="스크린샷 2026-04-12 215825" src="https://github.com/user-attachments/assets/d777e247-1b14-4700-bbff-bef8017c69d9" />
+<img width="772" height="1006" alt="스크린샷 2026-04-12 215835" src="https://github.com/user-attachments/assets/c32c991f-eff7-4345-a6e3-6bcfca47f424" />
+<img width="804" height="1085" alt="스크린샷 2026-04-12 215844" src="https://github.com/user-attachments/assets/bf9b2eec-3620-4792-9d6e-f6a0369340cb" />
 
 
 ***
 > **step 3: 에러 디버**
 
+<img width="813" height="803" alt="스크린샷 2026-04-12 220010" src="https://github.com/user-attachments/assets/a8f96f11-f8d8-40b6-bef4-8d8b54977846" />
+
+***
 
 
