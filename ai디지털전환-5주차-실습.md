@@ -21,7 +21,7 @@
 
 <img width="707" height="407" alt="스크린샷 2026-04-12 211539" src="https://github.com/user-attachments/assets/ebc21851-d836-4b19-ae5c-2d82be5217cf" />
 
-힌트를 조합후 다시 질문을 해보니 내 상황에 맞게 계획을 짜주었다
+**힌트를 조합후 다시 질문을 해보니 내 상황에 맞게 계획을 짜주었다**
 
  
 ***
