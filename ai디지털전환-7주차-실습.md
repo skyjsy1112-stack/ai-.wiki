@@ -36,11 +36,14 @@
 <img width="738" height="521" alt="image" src="https://github.com/user-attachments/assets/0558e334-7a0a-45e9-aca4-7836f47958e6" />
 ***
 > **Step 3: 이미지 기반 질문 **
+
 **그래프 이미지**
+
 <img width="574" height="352" alt="image" src="https://github.com/user-attachments/assets/d1883b05-dd7a-4f0f-867b-36a435d2fd82" />
 <img width="833" height="946" alt="image" src="https://github.com/user-attachments/assets/d15186ad-c1ae-4bb1-8869-757237debb0e" />
 <img width="770" height="583" alt="image" src="https://github.com/user-attachments/assets/1aa52fdc-1ac5-45cb-a589-181f123bf4b2" />
 ***
 
 **코드 스크린샷**
+
 <img width="688" height="380" alt="image" src="https://github.com/user-attachments/assets/cf78e9e7-8dff-4d73-9f9a-f598b4876e25" />
