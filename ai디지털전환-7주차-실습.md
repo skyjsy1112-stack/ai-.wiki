@@ -29,12 +29,14 @@
 <img width="621" height="338" alt="image" src="https://github.com/user-attachments/assets/d6181694-1907-48fd-953b-cd886ef7abf1" />
 <img width="753" height="905" alt="image" src="https://github.com/user-attachments/assets/0557fe9f-2e8b-4901-9294-1b39e6ac0d0a" />
 ***
+
 > **Step 2: OCR - 텍스트 추출**
 
 <img width="993" height="745" alt="스크린샷 2026-04-25 182214" src="https://github.com/user-attachments/assets/b1d17c00-b7b8-4147-9853-e163da32f563" />
 <img width="818" height="809" alt="image" src="https://github.com/user-attachments/assets/4ddc37ca-f9ff-43ca-af2b-0b09d16574b1" />
 <img width="738" height="521" alt="image" src="https://github.com/user-attachments/assets/0558e334-7a0a-45e9-aca4-7836f47958e6" />
 ***
+
 > **Step 3: 이미지 기반 질문 **
 
 **그래프 이미지**
