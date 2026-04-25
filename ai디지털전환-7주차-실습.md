@@ -24,7 +24,7 @@
 
 **실습2: 멀티모달-이미지분석**
 ***
-> **Step 1: 이미지 업로드 기본**
+>  **Step 1: 이미지 업로드 기본**
 
 <img width="621" height="338" alt="image" src="https://github.com/user-attachments/assets/d6181694-1907-48fd-953b-cd886ef7abf1" />
 <img width="753" height="905" alt="image" src="https://github.com/user-attachments/assets/0557fe9f-2e8b-4901-9294-1b39e6ac0d0a" />
