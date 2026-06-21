@@ -1,4 +1,4 @@
-**심화 프로젝트**
+**심화 프로젝트(기말고사 대체)**
 
 https://gamma.app/docs/AI--6evcybww19d9po2
 
