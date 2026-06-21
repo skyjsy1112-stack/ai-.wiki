@@ -8,3 +8,5 @@ https://gamma.app/docs/AI--6evcybww19d9po2
 
 
 [202410610정상윤 ai디지털전환 심화 프로젝트.pdf](https://github.com/user-attachments/files/29173969/202410610.ai.pdf)
+
+
